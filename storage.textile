@@ -1,0 +1,17 @@
+1. What is the largest capacity single hard drive you can find for sale on the internet(newegg.com or amazon.com are good options)? What is the capacity? How much does it cost?
+The largest one I can find is IronWolf Pro. It’s 22TB and it’s normal price is $480.
+
+2. What is the largest capacity single SSD you can find for sale on the internet(newegg.com or amazon.com are good options)? What is the capacity? How much does it cost?
+The largest one I can find is KingSpec. It’s 4TB and it’s normal price is $270.
+
+3. Find and compare 2 hard drives of the same capacity from the website newegg.com that have a significant price difference.  What may be the reason for this, include one specification to back up your thoughts.
+Seagate EXOS 20TB: $700
+IronWolf Pro 20TB: $500
+I couldn’t find much of a reason why these would be so different in price based on the specs and details listed on the page, but I think it might be the brand or the quality. The EXOS one has a huge sale and is marked as #1 bestselling, so I feel that maybe it’s better quality or maybe lasts longer than the IronWolf one. 
+
+4. Compare an SSD to a Hard Drive. Do a feature-to-feature comparison for at least 2 features other than size. 
+EXOS Hard Drive: High speed with low latency and good response times, more warranty protection (5yrs).
+KingSpec SSD: High transfer speed (560Mb/s), less warranty protection (3yrs).
+
+5. Briefly describe the difference between SAN and NAS. Storage Area Network vs. Network-attached storage.
+SAN is a network of disks used by servers while NAS is a pool of storage shared between a network of computers. 

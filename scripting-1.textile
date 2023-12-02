@@ -1,0 +1,6 @@
+didn't have much to note down
+
+.ps1 is the extension for PowerShell scripts 
+use fullfirstname.fulllastname to get to the desktop on viewportal, firstinitallastname doesn't work 
+use "whoami" to find the username needed to run commands (i.e. if it's firstinitallastname or not)
+do test-path to make sure things work (if unsure that they will) before running them, removes the whole "giant error message" if it fails to run issue 

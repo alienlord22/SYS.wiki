@@ -1,0 +1,8 @@
+1 Paragraph on the tool you used and concept of forensic investigations
+The tool I used (fls, fsstat, and fcat) were all super helpful when decoding files and trying to figure out if they were changed or edited to seem like different files. they also helped with finding out what was actually on the file, what kind of file it is and/or is supposed to be, and changing the file to the correct type to make it readable. it would be pretty helpful in forensic investigations to see if a file is really what it's supposed to be and if there's more on the file than you'd think.
+
+1 Paragraph for reflection
+It was pretty fun to use! I liked trying to find what file wasn't actually what it said it was and I loved that it was so easy to transfer the file to the correct type by just using a command instead of some other shenanigans. I also really liked how easy to understand/use it was and how it didn't have super long code strings or a bunch of specific conditions you'd have to add on to the end to have it do one small thing. 
+
+other:
+use capitals in titles with capital letters or else it doesn't recognize them (unlike windows) 

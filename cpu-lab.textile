@@ -1,0 +1,4 @@
+you can SS on the main desktop without clicking out of viewportal
+when downloading things, make sure to click "run when finished" or else they just don't run
+
+if using the CPU sim, you'll need multiple instructions for one thing, such as R0 + R1 being shown in R2.

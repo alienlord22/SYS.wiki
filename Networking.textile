@@ -1,0 +1,10 @@
+Ipv4: older IP version, can store 4 billion IP addresses.
+Ipv6: newer version, can store 360,000,000,000,000 IP addresses.
+
+ping: pings a server
+nslookup: identifies domain names from IP addresses and IP addresses from domain names. 
+tracert: traces the route network
+getmac: gets the Mac address of network interfaces
+hostname: shows the name of the device being used
+netstat: displays active TCP connections/ports the computer is using, ethernet stats, the IP routing table, and other helpful stats
+ipconfig /all: "Displays all current TCP/IP network configuration values and refreshes Dynamic Host Configuration Protocol (DHCP) and Domain Name System (DNS) settings", displays all Ipv4 & Ipv6 addresses, subnet masks, and default gateways for all parameters. 

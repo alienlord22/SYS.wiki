@@ -1,0 +1,34 @@
+sudo su to make a nano html page! it will NOT work otherwise!!
+"cd" is used for changing directories (i.e. "cd /var/log/apache2" makes your directory in terminal /var/log/apache2)
+
+
+1) What is bash, how is it used
+Bash is a scripting language or "Unix Shell" that was made to replace the Bourne shell. The main way I use it is to run scripts put into text files in terminal, but it can also be used for automating software dev. tasks like code compilation, debugging, change management and software testing. 
+
+2) What is curl, how is it used
+Curl is a command line tool that people use to transfer data to and from a server. It's used to request and transfer data from URLs in terminal, such as displaying the content like I did in this lab.
+
+3) Where is apache2 logs and what do they record
+apache2 logs store in /var/log/apache2 and sometimes /var/log/httpd directories. These directories store anything that was requested or is being requested form the Apache servers, including other computer requests, responses sent by Apache, and actions internally in the Apache server.
+
+4) How can scripting (bash scripts) help analyze apache2 logs
+Scripting can help break down apache2 logs into easy to understand pieces and/or show certain important pieces of information, like error logs, security issues, etc. 
+
+5) What are some of the open source apache log analysis tools, introduce a few and discuss their features.
+One: SemaText
+Sematext is a log centralization and aggregation tool that supports apache2 logs. It:
+- can provide an agent with preconfigured parsing rules for Apache2
+- can accept data from various sources and ship it via syslog 
+- is user friendly and allows you to edit and modify the log files
+
+Two: GoAccess
+GoAccess is an open source real time web log analyzer that supports Apache2 logs. It:
+- can parse Apache2 logs without additional configuration 
+- supports incremental log processing 
+- is easy to set up and easy to use 
+
+Three: Elastic Stack 
+Elastic Stack is a set of tools meant for gathering, parsing, and analyzing apache2 logs and many other web servers/technogies. It:
+- is easily scalable with the right hardware
+- has mature and configurable log shippers with native support for Apache2 logs & others
+- has rich & virtually unlimited visualizations 
